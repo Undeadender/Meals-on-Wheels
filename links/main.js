@@ -11,7 +11,7 @@ function toggleapx() {
 
 
 function showORsec() {
- var x = document.getElementById("OR-text");
+ var x = document.getElementById("OR-sec");
  if (x.style.display === "block") {
    x.style.display = "none";
  } else {
@@ -20,7 +20,16 @@ function showORsec() {
 }
 
 function showSEsec() {
- var x = document.getElementById("SE-text");
+ var x = document.getElementById("SE-sec");
+ if (x.style.display === "block") {
+   x.style.display = "none";
+ } else {
+   x.style.display = "block";
+ }
+}
+
+function showADVsec() {
+ var x = document.getElementById("ADV-sec");
  if (x.style.display === "block") {
    x.style.display = "none";
  } else {
