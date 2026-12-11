@@ -48,33 +48,36 @@ a {
 body{ 
     font-size:120%;
 }
+.link-button-anchor {
+    margin: 0 auto;
+    width: clamp(100px, 60%, 700px);
+    display: block;
+    text-decoration: none;
+    border-bottom: none;
+}
+
 .link-button {
     font-family: "Myriad Pro";
-    background-color:var(--democracy-yellow);
-    border:none;
+    background-color: var(--democracy-yellow);
+    border: none;
     height: 40px;
     width: 100%;
-    font-size:.9em;
+    font-size: .9em;
     border-radius: 4px;
     cursor: pointer;
     transition: 0.3s;
     color: black;
-    display: inline-block;
-} 
-.link-button:hover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.link-button:hover,
+.link-button:active {
     opacity: 1;
     background-color: #ffa600;
 }
-.link-button:active {
-    background-color: #ffa600;
-}
-.link-button-anchor {
-    margin: 0 auto;
-    width:50%;
-    display: block;
-    min-width: 450px;
 
-}
 
 
 
