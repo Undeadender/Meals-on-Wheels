@@ -2,8 +2,8 @@
 .Driver-Purple {color:var(--driver-purple);}
 .Teammate-Green {color:var(--teammate-green) ;}
 
-/* Sections */
-#nav-sec, #drive-sec, #spot-sec, #gun-sec, #sec-sec, #logi-sec, #sail-sec, #whale-sec, #ToT-sec, #web-text, #appx-sec, #OR-sec,#SE-sec, #ADV-sec {
+/* Sections: to change a sec to be visible by default switch it from name-sec to name-but */
+#OR-sec, #ADV-sec,#SE-sec {
     display: none;
     
 }
@@ -21,6 +21,7 @@
     --shock-blue: #6b63e5;
     --swarm-blue: #5fd4b5;
     --bot-red: #631011;
+    --hostile-red: #ff3031;
 }
 
 /* remove excess styles# */
@@ -74,13 +75,36 @@ body{
 
 .link-button:hover,
 .link-button:active {
-    opacity: 1;
+    opacity: .8;
     background-color: #ffa600;
 }
 
+.backbut-anchor {
+    width: 16%;
+    aspect-ratio: 9 / 1;
+    display: block;
+}
+.backbut {
+    font-family: "Myriad Pro";
+    background-color: var(--hostile-red);
+    border: none;
+    aspect-ratio: 9 / 1;
+    width: 100%;
+    font-size: .8em;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+    color: var(--accent-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
-
-
+.backbut:hover,
+.backbut:active {
+    opacity: .8;
+    background-color: var(--airstrike-red);
+}
 /* Style page content */
 
 #main {
